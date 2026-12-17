@@ -1,2 +1,5 @@
 .env
 #oneterm
+__pycache__/
+*.py[cod]
+.venv/
